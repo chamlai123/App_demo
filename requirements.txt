@@ -1,0 +1,8 @@
+streamlit
+catboost
+shap
+pandas
+numpy
+plotly
+scikit-learn
+matplotlib
